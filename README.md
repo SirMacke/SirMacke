@@ -6,14 +6,14 @@
 - 🏠 e/acc, self-hosted where I can
 - 🛠️ Open source: [aaplot](https://github.com/SirMacke/aaplot), a terminal dashboard for comparing AI models, and [adsense-mcp](https://github.com/SirMacke/adsense-mcp), in the official MCP registry
 <!-- - 📊 [Watchfloor](https://github.com/SirMacke/watchfloor): self-hosted control room for your personal wealth (uncomment when public) -->
-- 🚁 Flying FPV drones ([YouTube](https://www.youtube.com/c/maxhelmersson))
+- 🚁 Flying FPV drones ([YouTube](https://www.youtube.com/@maxhelmersson))
 - 📫 [helmersson.se](https://www.helmersson.se) · max@helmersson.se
 
 <h3 align="left">Socials</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/maximilian-helmersson" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/maximilian-helmersson" height="30" width="40" /></a>
 <a href="https://www.instagram.com/max.helmersson/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/max.helmersson/" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/maxhelmersson" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="maxhelmersson" height="30" width="40" /></a>
+<a href="https://www.youtube.com/@maxhelmersson" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="maxhelmersson" height="30" width="40" /></a>
 <a href="https://discordapp.com/users/288705068914573322" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discordapp.com/users/288705068914573322" height="30" width="40" /></a>
 </p>
 
