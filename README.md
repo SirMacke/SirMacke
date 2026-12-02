@@ -5,9 +5,9 @@
 - 🤖 Building AI agents and automation pipelines
 - 🏠 e/acc, self-hosted where I can
 - 🛠️ Open source: [aaplot](https://github.com/SirMacke/aaplot) · [adsense-mcp](https://github.com/SirMacke/adsense-mcp) · [sendless-mcp](https://github.com/SirMacke/sendless-mcp)
-<!-- - 📊 [Watchfloor](https://github.com/SirMacke/watchfloor): self-hosted control room for your personal wealth (uncomment when public) -->
 - 🚁 Flying FPV drones ([YouTube](https://www.youtube.com/@maxhelmersson))
 - 📫 [helmersson.se](https://www.helmersson.se) · max@helmersson.se
+<!-- - 📊 [Watchfloor](https://github.com/SirMacke/watchfloor): self-hosted control room for your personal wealth (uncomment when public) -->
 
 <h3 align="left">Socials</h3>
 <p align="left">
