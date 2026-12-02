@@ -4,7 +4,7 @@
 - 🔭 Working on [W3 Commerce](https://www.w3-commerce.com) & [W3 Software](https://www.w3-software.com)
 - 🤖 Building AI agents and automation pipelines
 - 🏠 e/acc, self-hosted where I can
-- 🛠️ Open source: [aaplot](https://github.com/SirMacke/aaplot), a terminal dashboard for comparing AI models, and [adsense-mcp](https://github.com/SirMacke/adsense-mcp), in the official MCP registry
+- 🛠️ Open source: [aaplot](https://github.com/SirMacke/aaplot), a terminal dashboard for comparing AI models, [adsense-mcp](https://github.com/SirMacke/adsense-mcp), in the official MCP registry, and [sendless-mcp](https://github.com/SirMacke/sendless-mcp), an IMAP MCP server that lets AI agents read mail and write drafts but never send
 <!-- - 📊 [Watchfloor](https://github.com/SirMacke/watchfloor): self-hosted control room for your personal wealth (uncomment when public) -->
 - 🚁 Flying FPV drones ([YouTube](https://www.youtube.com/@maxhelmersson))
 - 📫 [helmersson.se](https://www.helmersson.se) · max@helmersson.se
